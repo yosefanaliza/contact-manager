@@ -32,3 +32,4 @@ Thumbs.db
 /app/entities/
 /app/db_interactor.py
 /app/api.py
+compose.yaml
